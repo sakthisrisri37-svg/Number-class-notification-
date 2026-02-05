@@ -1,0 +1,31 @@
+import java.util.Scanner;
+
+public class NumberClassification {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+
+        // Classification based on value
+        if (num > 0) {
+            System.out.println("Notification: Positive number");
+        } else if (num < 0) {
+            System.out.println("Notification: Negative number");
+        } else {
+            System.out.println("Notification: Zero");
+        }
+
+        // Classification based on even or odd
+        if (num != 0) {
+            if (num % 2 == 0) {
+                System.out.println("Notification: Even number");
+            } else {
+                System.out.println("Notification: Odd number");
+            }
+        }
+
+        sc.close();
+    }
+}
